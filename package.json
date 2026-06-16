@@ -108,7 +108,7 @@
     "vaul": "^0.9.9",
     "zod": "^3.23.8",
     "redis": "^4.6.10",
-    "nodemailer": "^6.9.7",
+    "nodemailer": "^8.0.9",
     "@types/nodemailer": "^6.4.14"
   },
   "devDependencies": {
